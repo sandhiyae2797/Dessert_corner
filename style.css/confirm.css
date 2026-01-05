@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff7f0;
+}
+
+header {
+  background-color: palevioletred;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.confirm-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.confirm-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.confirm-box img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.home-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: palevioletred;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.home-btn:hover {
+  background-color: #d4507a;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color:palevioletred;
+  margin-top: 60px;
+}
