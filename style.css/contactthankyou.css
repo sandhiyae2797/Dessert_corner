@@ -1,0 +1,45 @@
+/* THANK YOU PAGE */
+.thankyou-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8bbd0, #fce4ec);
+  padding: 20px;
+}
+
+.thankyou-box {
+  background-color: #fff;
+  max-width: 420px;
+  width: 100%;
+  padding: 30px 25px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.thankyou-box h1 {
+  color:palevioletred;
+  margin-bottom: 15px;
+}
+
+.thankyou-box p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.home-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 22px;
+  background-color:palevioletred;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.home-btn:hover {
+  background-color: palevioletred;
+}
